@@ -1,0 +1,71 @@
+/* Custom Breadcrumb Styles */
+.breadcrumb-wrapper {
+    background: #fff;
+    border-bottom: 1px solid #d8dbe0;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+}
+
+.breadcrumb-custom {
+    display: flex;
+    align-items: center;
+    padding: 0.875rem 0;
+    margin: 0;
+    background: transparent;
+    font-size: 0.875rem;
+    list-style: none;
+}
+
+.breadcrumb-custom .breadcrumb-item {
+    display: flex;
+    align-items: center;
+    color: #6c757d;
+}
+
+.breadcrumb-custom .breadcrumb-item + .breadcrumb-item::before {
+    content: ">";
+    padding: 0 0.75rem;
+    color: #adb5bd;
+    font-weight: 400;
+}
+
+.breadcrumb-custom .breadcrumb-item a {
+    color: #4f5d73;
+    text-decoration: none;
+    transition: color 0.15s ease-in-out;
+}
+
+.breadcrumb-custom .breadcrumb-item a:hover {
+    color: #321fdb;
+}
+
+.breadcrumb-custom .breadcrumb-item.active {
+    color: #321fdb;
+    font-weight: 500;
+}
+
+/* Dark mode support */
+[data-coreui-theme="dark"] .breadcrumb-wrapper {
+    background: #2e3239;
+    border-bottom-color: #3c4048;
+}
+
+[data-coreui-theme="dark"] .breadcrumb-custom .breadcrumb-item {
+    color: #adb5bd;
+}
+
+[data-coreui-theme="dark"] .breadcrumb-custom .breadcrumb-item a {
+    color: #dee2e6;
+}
+
+[data-coreui-theme="dark"] .breadcrumb-custom .breadcrumb-item a:hover {
+    color: #768fff;
+}
+
+[data-coreui-theme="dark"] .breadcrumb-custom .breadcrumb-item.active {
+    color: #768fff;
+}
+
+[data-coreui-theme="dark"] .breadcrumb-custom .breadcrumb-item + .breadcrumb-item::before {
+    color: #6c757d;
+}
